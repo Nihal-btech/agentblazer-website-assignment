@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentblazer Club Inauguration</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: rgb(15, 15, 15);
+            margin: 0;
+            padding: 0;
+        }
+
+        
+
+        html {
+          scroll-behavior: smooth;
+          scroll-padding-top: 50px
+        }
+
+        nav {
+          position: fixed;    
+          top: 0;           
+          left: 0;          
+          z-index: 1000;
+        }
+        
+         nav {
+          width: 100%;
+          background-color: rgb(92,92,92);
+          color: white;
+          padding: 12px 0px;
+          display: flex;
+          justify-content: center;
+          gap: 60px;
+        }
+
+        nav a{
+          color: white;
+          text-decoration: none;
+          font-size: 16px;
+          transition: transform 0.25s;
+        }
+
+        nav a:hover {
+          transform: scale(1.1);
+        }
+
+        .header-logo {
+          text-align: center;
+        }
+
+        .club-text {
+          font-size: 1.875rem; 
+          color: #bdc9e0; 
+          line-height: 1; 
+          font-family: 'Caveat', cursive;
+        }
+        
+        .agent-logo {
+          width: 35%;
+          height: 50%;
+          margin-top: 2rem;
+        }
+
+        .anurag_logo {
+          text-align: center;
+          width: 10%;
+          height: auto;
+          margin-top: 4rem;
+          display: flex;
+          margin-left: 1.4rem;
+        }
+
+        .intro {
+          text-align: center;
+          margin: 2.5rem;
+        }
+
+        .p1{
+          font-size: 30px;
+          color: rgb(167, 158, 158);
+          margin: 8px;
+          font-family: 'Caveat';
+          margin-bottom: 15px;
+        }
+        
+        .inaug {
+          margin: 20px;
+          font-family: Arial;
+          font-weight: bold;
+          font-size: 35px;
+          color: rgb(125, 125, 228);
+        }
+
+        .date {
+          margin: 12px;
+          font-family: Arial;
+          font-weight: bold;
+          font-size: 35px;
+          color: rgb(167, 158, 158); 
+        }
+
+        .stats-grid {
+          display: flex;
+          align-items: center;
+          gap: 50px;
+          margin: 3.1rem 5rem;
+        }
+
+        .stats-card {
+          border: 1px solid rgb(92,92,92);
+          width: 500px;
+          height: 140px;
+          border-radius: 20px;
+          background-color: rgba(92, 92, 92, 0.1);
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          transition: box-shadow 0.15s,transform 0.15s;
+        }
+
+        .stats-card:hover {
+          box-shadow: 1px 1px 10px rgba(255, 68, 0, 0.838);
+          transform: scale(1.03);
+        }
+
+        .numbers {
+          color: orangered;
+          font-size: 30px;
+          font-weight: 600;
+          margin-bottom: 10px;
+        }
+
+        .info {
+          margin-top: 0px;
+          font-size: 25px;
+          color: rgba(245, 245, 220, 0.703);
+        }
+
+        h1 {
+          text-align: center;
+          margin: 4.5rem 0;
+          font-size: 40px;
+          color: rgba(255, 255, 255, 0.845);
+        }
+
+        .speaker-grid {
+          display: flex;
+          align-items: center;
+          gap: 50px;
+          margin: 2rem 5rem;
+        }
+
+        .speaker-card {
+          width: 500px;
+          height: 575px;
+          border-radius: 10px;
+          border: 1px solid rgb(92,92,92);
+          background-color: rgba(92, 92, 92, 0.1);
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .profile-pic {
+          width: 150px;
+          height: 150px;
+          border-radius: 75px;
+          border: 4px solid rgba(128, 128, 128, 0.347);
+          object-fit: cover;
+          margin-top: 25px;
+          margin-bottom: 20px;
+          box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.313);
+        }
+
+        .name {
+          color: rgba(245, 245, 220, 0.703);
+          font-size: 25px;
+          font-weight: bold;
+          margin: 0px;
+        }
+
+        .work {
+          margin: 8px;
+          color: rgb(251, 109, 58);
+          font-size: 20px;
+          font-weight: bold;
+        }
+
+        .descrip {
+          padding: 8px 20px;
+          font-size: 18px;
+          text-align: center;
+          line-height: 1.4;
+          color: rgb(113, 113, 113);
+        }
+
+        .prolink {
+          font-size: 18px;
+          color: rgba(82, 82, 255, 0.822);
+          font-weight: bold;
+          text-decoration: none;
+        }
+
+        .prolink:hover {
+          text-decoration: underline;
+        }
+
+        #VisionMission h1 {
+          margin-bottom: 30px;
+        }
+
+        .missiontext {
+          text-align: center;
+        }
+
+        .mission {
+          margin: 4rem auto;
+          text-align: center;
+          font-size: 20px;
+          color: beige;
+          width: 50%;
+          line-height: 1.38;
+        }
+
+        .vision-grid {
+          display: flex;
+          align-items: center;
+          gap: 50px;
+          margin: 2rem 5rem;
+        }
+
+        .vision-card {
+          border: 1px solid rgb(92,92,92);
+          width: 500px;
+          height: 235px;
+          border-radius: 20px;
+          background-color: rgba(92, 92, 92, 0.1);
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          transition: box-shadow 0.15s,transform 0.15s;
+        }
+
+        .vision-card:hover {
+          transform: scale(1.02);
+          box-shadow: 1px 1px 10px rgba(71, 237, 237, 0.374);
+        }
+
+        .visioncard-icon {
+          margin: 15px;
+          font-size: 3rem;
+        }
+
+        .vision-card h3 {
+          margin: 8px;
+          font-size: 1.25rem;
+          line-height: 1.75rem;
+          color: rgb(71, 237, 237);
+        }
+
+        .vision-card p {
+          text-align: center;
+          color: aliceblue;
+          margin: 8px;
+          width: 90%;
+          line-height: 1.5;
+          font-size: 18px;
+        }      
+        
+        .timeline {
+          position: relative;
+          max-width: 900px;
+          margin: auto;
+          padding: 20px 0;
+        }
+
+        .timeline::after {
+          content: '';
+          position: absolute;
+          width: 4px;
+          background-color: #3366ff;
+          top: 0;
+          bottom: 0;
+          left: 50%;
+          margin-left: -2px;
+        }
+
+        .timeline-item {
+          padding: 20px 40px;
+          position: relative;
+          width: 50%;
+        }
+
+        .timeline-item::before {
+          content: '';
+          position: absolute;
+          width: 16px;
+          height: 16px;
+          background-color: #fff;
+          border: 4px solid orangered;
+          border-radius: 50%;
+          top: 30px;
+          z-index: 1;
+        }
+
+        .timeline-item.left {
+          right: 9%;
+        }
+
+        .timeline-item.right {
+          left: 50%;
+        }
+
+        .timeline-item.left::before {
+          right: -12px;
+        }
+
+        .timeline-item.right::before {
+          left: -12px;
+        }
+
+        .timeline-content {
+          padding: 30px;
+          background-color: rgba(92, 92, 92, 0.1);
+          border: 1px solid rgb(92,92,92);
+          border-radius: 8px;
+        }
+
+        .time {
+          display: block;
+          color: #3366ff;
+          font-weight: bold;
+          margin-bottom: 8px;
+          font-size: 18px;
+        }
+
+        .timeline-content h3 {
+          margin: 0 0 8px;
+          font-weight: bold;
+          color: #bdc9e0;
+          line-height: 1.4;
+        }
+
+        .timeline-content p {
+          margin: 12px auto;
+          color: #797777;
+        }
+
+        .why-div {
+          text-align: center;
+          color: #bdc9e0;
+        }
+
+        .why-div p {
+          width: 75%;
+          text-align: center;
+          margin: 20px auto;
+          font-size: 20px;
+          line-height: 1.4;
+        }
+
+        .piechart {
+          margin: 20px;
+          height: 50%;
+          width: 50%;
+          border-radius: 15px;
+          transition: transform 0.15s;
+        }
+
+        .piechart:hover {
+          transform: scale(1.02);
+        }
+        
+        .spotlight-card {
+          display: flex;
+          margin: 5rem 3rem;
+          background-color: rgba(92, 92, 92, 0.1);
+          border: 1px solid rgb(92,92,92);
+          border-radius: 8px;
+        }
+
+        .leftside {
+          padding-right: 15rem;
+        }
+
+        .trophy {
+          padding-top: 2.5rem;
+          padding-left: 15rem;
+          font-size: 100px;
+          padding-bottom: 0;
+        }
+        
+        .trophy-number {
+          margin: 15px ;
+          padding-left: 17rem;
+          font-size: 60px;
+          font-weight: bold;
+          color: orangered;
+          margin-bottom: 0;
+        }
+
+        .trophy-text {
+          margin-top: 10px;
+          padding-left: 12rem;
+          color: #bdc9e0;
+          font-size: 25px;
+          padding-bottom: 2.5rem;
+          width: 100%;
+        }
+
+        .right-side p {
+          font-size: 20px;
+          color: #bdc9e0;
+          line-height: 1.4;
+          text-align: center;
+          padding-right: 50px;
+        }
+
+        .piechart2 {
+          margin: 5rem 3rem;
+          object-fit: cover;
+          height: 80%;
+          width: 150%;
+          border-radius: 10px;
+        }
+
+        .blockcard {
+          display: flex;
+        }
+
+        .leftside2 {
+          padding-right: 15rem;
+        }
+
+        .right-side2 p {
+          font-size: 20px;
+          color: #bdc9e0;
+          line-height: 1.4;
+          text-align: center;
+          padding-right: 50px;
+          padding-left: 50px;
+        }
+
+        .right-side2 h1 {
+          margin-top: 10rem;
+        }
+
+        .impactcard {
+          display: flex;
+          margin: 5rem 0rem;
+        }
+
+        .leftside3 {
+          max-width: 60rem;
+        }
+
+        .leftside3 p{
+          font-size: 20px;
+          color: #bdc9e0;
+          text-align: center;
+          padding: 1rem 3rem;
+          line-height: 1.4;
+        }
+
+        .growth {
+          width: 93%;
+          height: 105%;
+          object-fit: cover;
+          border-radius: 10px;
+          margin-right: 48px;
+        }
+
+        footer {
+          margin-top: 10rem;
+          background-color: rgba(92, 92, 92, 0.265);
+          text-align: center;
+        }
+        
+        footer h1{
+          padding-top: 30px;
+          font-weight: bold;
+          color: beige;
+          padding-bottom: 0;
+          margin: 20px;
+        }
+        
+        footer p {
+          color: #fff;
+          font-size: 18px;
+          margin-bottom: 20px;
+        }
+
+        footer a {
+          display: inline-block;
+          margin-top: 20px;
+          margin-bottom: 35px;
+          color: white;
+          text-decoration: none;
+          font-size: 18px;
+          font-weight: bold;
+          background-color: orangered;
+          padding: 14px 24px;
+          border: none;
+          border-radius: 8px;
+          transition: opacity 0.15s;
+        }
+
+        footer a:hover {
+          opacity: 0.85;
+        }
+    </style>    
+</head>
+<body>
+  <nav>
+    <a href="#Home">Home</a>
+    <a href="#Speaker">Speaker</a>
+    <a href="#VisionMission">Vision & Mission</a>
+    <a href="#Agenda">Inaugural Agenda</a>
+    <a href="#Why">Why Agentforce & Responsible AI</a>
+    <a href="#Spotlight">Spotlight</a>
+    <a href="#LearningBlocks">Core Interactive Learning Blocks</a>
+    <a href="#Impact">Expected Impact</a>
+  </nav>
+
+  <section id="Home">
+    <div class="header-logo">
+        <img src="anurag-logo-2.png" class="anurag_logo">
+        <img src="Agentblazer-logo.png" class="agent-logo">
+        <span class="club-text">club</span>
+      </div>
+
+      <div style="text-align: center; margin-top: 0px;">
+        
+      </div>
+
+      <div class="intro">
+        <p class="p1">An Initiative by The Office of Industry Alliances</p>
+        <p class="p1">In collaboration with Salesforce Global Workforce Development Team</p>
+        <p class="inaug">Inauguration Ceremony</p>
+        <p class="date">August 5, 2025</p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stats-card">
+          <p class="numbers">150+</p>
+          <p class="info">Expected Attendees</p>
+        </div>
+
+        <div class="stats-card">
+          <p class="numbers" style="color: rgb(47, 189, 47);">8</p>
+          <p class="info">Keynote Sessions & Activities</p>
+        </div>
+
+        <div class="stats-card">
+          <p class="numbers" style="color: rgb(246, 103, 127);">1</p>
+          <p class="info">Pioneering Community</p>
+        </div>
+      </div>
+
+  </section>
+   
+  <section id="Speaker">
+    <h1>Meet Our Speakers</h1>
+
+    <div class="speaker-grid">
+      <div class="speaker-card">
+        <img src="RaviTamada-Picture.jpg" class="profile-pic">
+        <p class="name">Ravi Tamada</p>
+        <p class="work">Solutions Architect, Capgemini</p>
+        <p class="descrip">Ravi Tamada is an integration expert with 20 years of experience, specializing in Salesforce, MuleSoft and other integration products. Expert in providing complex integration solutions. As a MuleSoft Ambassador and Hyderabad MuleSoft Community Leader, he is active in the Salesforce and community ecosystems, and regularly conducts and speaks at community events.</p>
+
+        <a href="https://www.linkedin.com/in/ravi-tamada-7543bb1a/" target="_blank" class="prolink">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
+            <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"></path>
+          </svg> 
+          LinkedIn Profile
+        </a>
+      </div>
+
+      <div class="speaker-card">
+        <img src="Siddhartha-photo-cropped.jpeg" class="profile-pic">
+        <p class="name">Dr. Siddhartha Ghosh</p>
+        <p class="work">Director of OIA, Anurag University</p>
+        <p class="descrip">Dr. Siddhartha Ghosh is a passionate leader in academic-industry collaboration, driving initiatives that bridge the gap between education and practical workforce needs. With expertise in mentorship, leadership, and L&D, he is also deeply involved in academics and research in Artificial Intelligence, Machine Learning, and Deep Learning.</p>
+
+        <a href="https://www.linkedin.com/in/dr-siddhartha-ghosh-ba019016/" target="_blank" class="prolink">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
+            <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"></path>
+          </svg> 
+          LinkedIn Profile
+        </a>
+      </div>
+
+      <div class="speaker-card">
+        <img src="vikas-photo.png" class="profile-pic">
+        <p class="name">Vikas Bandaru</p>
+        <p class="work">Technical Manager, OIA, Anurag Universit</p>
+        <p class="descrip">Vikas Bandaru is a curriculum designer and educator with over a decade of experience, specializing in transforming complex technical subjects into engaging learning experiences. He is a 2X Salesforce Certified Developer with expertise in Java and other full-stack technologies, and he is currently focused on using Generative AI to make learning and development more innovative.</p>
+
+        <a href="https://www.linkedin.com/in/vikas-bandaru/" target="_blank" class="prolink">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
+            <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"></path>
+          </svg> 
+          LinkedIn Profile
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="VisionMission">
+    <h1>Our Vision & Mission</h1>
+
+    <div class="missiontext">
+      <p class="mission">The official launch of the Agentblazer Club aims to build a vibrant community centered around Agentforce and Responsible AI, inspiring students to pursue groundbreaking careers and fostering connections with industry leaders.</p>
+    </div>
+
+    <div class="vision-grid">
+      <div class="upper"></div>
+      <div class="vision-card">
+        <span class="visioncard-icon">🚀</span>
+        <h3>Official Launch</h3>
+        <p>Formally introduce the club to the university community and our industry partners.</p>
+      </div>
+
+      <div class="vision-card">
+        <span class="visioncard-icon">💡</span>
+        <h3>Inspire & Motivate</h3>
+        <p>Share insights on career opportunities in Agentforce and Responsible AI.</p>
+      </div>
+
+      <div class="vision-card">
+        <span class="visioncard-icon">🏆</span>
+        <h3>Showcase Talent</h3>
+        <p>Highlight student achievements through project presentations and awards.</p>
+      </div>      
+    </div>
+
+    <div class="vision-grid">
+      <div class="upper"></div>
+      <div class="vision-card">
+        <span class="visioncard-icon">🤝</span>
+        <h3>Facilitate Networking</h3>
+        <p>Connect students with faculty, club leads, and industry professionals.</p>
+      </div>
+
+      <div class="vision-card">
+        <span class="visioncard-icon">🗺️</span>
+        <h3>Outline Initiatives</h3>
+        <p>Present the club's roadmap, including summer training and future projects.</p>
+      </div>
+
+      <div class="vision-card">
+        <span class="visioncard-icon">🧠</span>
+        <h3>Generate Awareness</h3>
+        <p>Educate attendees on the club's mission, vision, and planned activities.</p>
+      </div>      
+    </div>
+  </section>
+
+  <section id="Agenda">
+    <h1>The Inaugural Agenda</h1>
+
+    <div class="timeline">  
+      <div class="timeline-item left">
+        <div class="timeline-content">
+          <span class="time">09:15 AM</span>
+          <h3>Welcome</h3>
+          <p>You will be received by Club Leads at the campus.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item right">
+        <div class="timeline-content">
+          <span class="time">09:30 AM</span>
+          <h3>Coffee & Networking</h3>
+          <p>With the Director of the Office of Industry Alliances & team.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item left">
+        <div class="timeline-content">
+          <span class="time">10:00 AM</span>
+          <h3>Welcome Speech by Dr. V Vijaya Kumar, Dean, School of Engineering</h3>
+          <p>Speech to kick off the event.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item right">
+        <div class="timeline-content">
+          <span class="time">10:10 AM</span>
+          <h3>Welcome & Inaugural Speech</h3>
+          <p>By Dr. Siddhartha Ghosh, Director, the Office of Industry Alliances.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item left">
+        <div class="timeline-content">
+          <span class="time">10:20 AM</span>
+          <h3>Salesforce Training Overview during Summer Break</h3>
+          <p>By Vikas Bandaru, Technical Manager, OIA.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item right">
+        <div class="timeline-content">
+          <span class="time">10:30 AM</span>
+          <h3>Top Project Presentations</h3>
+          <p>Students showcase their innovative projects.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item left">
+        <div class="timeline-content">
+          <span class="time">11:00 AM</span>
+          <h3>Special Achievement Awards</h3>
+          <p>To 2026 Batch participants.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item right">
+        <div class="timeline-content">
+          <span class="time">11:15 AM</span>
+          <h3>Introducing Student Leads of the Club & Plan Ahead</h3>
+          <p>Meet the club's leadership and learn about future plans.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item left">
+        <div class="timeline-content">
+          <span class="time">11:30 AM</span>
+          <h3>Expert Session by Ravi Tamada, Solutions Architect, Capgemini</h3>
+          <p>"Salesforce Career Guidance", followed by Q&A.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item right">
+        <div class="timeline-content">
+          <span class="time">12:15 PM</span>
+          <h3>IAgentforce Project Expo & Networking</h3>
+          <p>Explore projects and network with peers and faculty.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item left">
+        <div class="timeline-content">
+          <span class="time">01:20 PM</span>
+          <h3>Lunch</h3>
+          <p>Connect and refuel.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="Why">
+    <div class="why-div">
+      <h1>Why Agentforce & Responsible AI? Shaping the Future</h1>
+      <p>Agentforce and Responsible AI are at the forefront of technological innovation. This chart highlights the key pillars that ensure AI systems are developed and used ethically and effectively, addressing real-world challenges with integrity. Understanding these principles is crucial for building trustworthy AI solutions.</p>
+      <img src="piechart.png" class="piechart">
+    </div>
+  </section>
+
+
+  <section id="Spotlight">
+    <div class="spotlight-card">
+      <div class="leftside">
+        <div class="trophy">
+          🏆
+        </div>
+        <p class="trophy-number">2</p>
+        <p class="trophy-text">Major Recognitions</p>
+      </div>
+
+      <div class="right-side">
+        <h1>Spotlight on Student Talent</h1>
+        <p>A core part of our mission is to celebrate student achievement. The inauguration will feature two key recognitions: the Best Project Presentation, where students showcase their practical skills, and the Special Achievement Awards, honoring outstanding contributions throughout the year.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="LearningBlocks">
+    <div class="blockcard">
+      <div class="leftside2">
+        <img src="piechart2.png" class="piechart2">
+      </div>
+      <div class="right-side2">
+        <h1>Core Interactive Learning Blocks</h1>
+        <p>Two hours are dedicated to immersive, interactive experiences. The pie chart shows an equal split between the career-focused session on Agentforce & Responsible AI and the hands-on Project Expo, ensuring attendees get a balanced dose of expert insight and peer-to-peer learning.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="Impact">
+    <div class="impactcard">
+      <div class="leftside3">
+        <h1>Expected Impact & Future Growth</h1>
+        <p>The inauguration is just the beginning. We anticipate a significant increase in student engagement and membership following the event. This projection illustrates our goal for sustained growth as we roll out new programs and initiatives, solidifying the club's impact on campus.</p>
+      </div>
+      <div class="right-side3">
+        <img src="growthchart.png" class="growth">
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <h1>Ready to Innovate?</h1>
+    <p>Join the Agentblazer Club and be part of the future of AI.</p>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSeMQYnhllKiR9gbqhm_yKAm56tj-6-DWpuOnHIc7SY3ZFfCyA/viewform" target="_blank">Become a Member</a>
+  </footer>
+</body>
+</html>  
